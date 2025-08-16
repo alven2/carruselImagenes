@@ -1,0 +1,16 @@
+primero se hace un variable array con el nombre de las imagenes puestos, ejemplo ['cero.jpg', 'folder/hola.png'],
+
+luego se crea una variable con el que se hara el indice, con el valor inicial en 0.
+
+luego se hace una variable que rescata el elemento imagen del dom vacio, para luego asignarle la imagen dinamicamente.
+
+luego ahi si, seleccionamos el variable del elemento imagen de dom para asignarle una imagen inicial, ejemplo = $marco.src = arrayImagenes[indice],
+
+luego se crea las funciones del boton mas y menos, y estas se aplicaran despues con onclick al dom.
+
+ya en la funcion de agregar le asignamos al indice un valor igual += 1,
+y creamos un if donde si el indice es mayor al valor del arreglo de las imagenes, ejemplo indice > arrayImagenes.length, ya despues le ponemos que si eso cumple, un 0, para regresarlo al valor 0, ese es el valor inicial, y despues por abajo de bloque del if le asignamos el imagen elemeto del dom lo siguiente, $marco.src = arrayImagenes[indice].
+
+por ultimo la funcion de menos, asignamos al indice -= 1, luego el if le pedimos si el indice es menor que 0, le asignaremos al indice el arrayImagenes.length - 1, y luego e l elemento imagen del dom como el paso anterior.
+
+la verdad creo que no vale la pena esta instruccion jajajajaja.
